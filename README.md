@@ -1,7 +1,7 @@
-# 🖱️ Mouse Gesture Daemon
+# Mouse Gesture Daemon
 
-A lightweight Linux background app that recognises mouse gestures and triggers actions.
-Hold the **right mouse button**, draw a shape, and release — that's it.
+A lightweight Windows background app that recognises mouse gestures and triggers actions.
+Hold the **right mouse button**, draw a shape, and release.
 
 ---
 
@@ -27,19 +27,6 @@ python3 gesture_daemon.py
 ```
 
 Then hold **right-click** and draw one of the built-in gestures.
-
----
-
-## Built-in Gestures
-
-| Shape | Name | Default action |
-|-------|------|---------------|
-| D shape | `d` | Open terminal (`xterm`) |
-| ○ Circle | `circle` | Open Firefox |
-| L shape | `l` | Open file manager |
-| V shape | `v` | Show notification |
-| ✓ Checkmark | `checkmark` | Ctrl+C (copy) |
-| Z shape | `z` | Ctrl+Z (undo) |
 
 ---
 
