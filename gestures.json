@@ -1,0 +1,29 @@
+{
+  "_comment": "Mouse Gesture Daemon - Configuration",
+  "_help": {
+    "threshold": "Match confidence 0.0-1.0. Lower = more lenient, higher = stricter (0.55-0.70 recommended)",
+    "trigger_button": "Which mouse button to hold while drawing: 'right', 'middle'",
+    "action_types": {
+      "launch": "Run a program. Set 'command' to a list, e.g. [\"chrome.exe\"]",
+      "notify": "Show a desktop notification. Set 'message'.",
+      "key": "Send a key combo via xdotool. Set 'key', e.g. 'ctrl+c'",
+      "script": "Run a shell command. Set 'script', e.g. 'start notepad'"
+    }
+  },
+  "threshold": 0.6,
+  "trigger_button": "right",
+  "gestures": {
+    "c": {
+        "action": "launch",
+        "command": ["C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"]
+  },
+    "d": {
+        "action": "launch",
+        "command": ["cmd", "/c", "start", "steam://rungameid/1422450"]
+  },
+    "s": {
+        "action": "launch",
+        "command": ["cmd", "/c", "start", "spotify:"]
+  }
+  }
+}
