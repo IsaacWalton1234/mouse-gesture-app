@@ -12,18 +12,5 @@
   },
   "threshold": 0.6,
   "trigger_button": "right",
-  "gestures": {
-    "c": {
-        "action": "launch",
-        "command": ["C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"]
-  },
-    "d": {
-        "action": "launch",
-        "command": ["cmd", "/c", "start", "steam://rungameid/1422450"]
-  },
-    "s": {
-        "action": "launch",
-        "command": ["cmd", "/c", "start", "spotify:"]
-  }
-  }
+  "gestures": {}
 }
